@@ -8,9 +8,8 @@ __pycache__/
 .venv/
 venv/
 
-# 运行产物
-build/chroma/
-build/chunks.json
+# 运行产物（向量矩阵、切块索引、日志）
+build/
 logs/
 *.log
 

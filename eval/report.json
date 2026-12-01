@@ -1,0 +1,47 @@
+{
+  "recall": 1.0,
+  "rows": [
+    {
+      "q": "基坑支护的监测点间距宜控制在多少？",
+      "expect": "20m",
+      "hit": true,
+      "top_vec_sim": 0.5847,
+      "refused": false
+    },
+    {
+      "q": "高处作业是指坠落基准面多少米及以上？",
+      "expect": "2m",
+      "hit": true,
+      "top_vec_sim": 0.5111,
+      "refused": false
+    },
+    {
+      "q": "施工现场临时用电应采用几级配电几级漏电保护？",
+      "expect": "三级配电",
+      "hit": true,
+      "top_vec_sim": 0.5352,
+      "refused": false
+    },
+    {
+      "q": "有限空间作业应坚持什么原则？",
+      "expect": "先通风",
+      "hit": true,
+      "top_vec_sim": 0.6764,
+      "refused": false
+    },
+    {
+      "q": "动火作业明火与易燃易爆物的安全距离不应小于多少？",
+      "expect": "10m",
+      "hit": true,
+      "top_vec_sim": 0.5653,
+      "refused": false
+    },
+    {
+      "q": "安全带正确的使用方式是？",
+      "expect": "高挂低用",
+      "hit": true,
+      "top_vec_sim": 0.3226,
+      "refused": true
+    }
+  ]
+}

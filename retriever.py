@@ -26,10 +26,13 @@ def retrieve(question, top_k=None):
     vec_ids = [_chunks[i]["id"] for i in cand]
     top_vec_sim = float(sims[cand[0]]) if len(cand) else 0.0
 
-    # 2) BM25 召回（关键词命中，对"20m""JGJ59"这类精确词更稳）
-    bm25_scores = _bm25.get_scores(list(jieba.cut(question)))
-    bm_order = np.argsort(-bm25_scores)[:config.RETRIEVE_CANDIDATES]
-    bm_ids = [_chunks[i]["id"] for i in bm_order]
+    # 2) BM25 召回（关键词命中，对"20m""JGJ59"这类精确词更稳）；USE_BM25=0 时跳过，用于 A/B 对照
+    if config.USE_BM25:
+        bm25_scores = _bm25.get_scores(list(jieba.cut(question)))
+        bm_order = np.argsort(-bm25_scores)[:config.RETRIEVE_CANDIDATES]
+        bm_ids = [_chunks[i]["id"] for i in bm_order]
+    else:
+        bm_ids = []
 
     # 3) RRF 融合两路排名
     def rrf(order):
