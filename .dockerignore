@@ -1,0 +1,19 @@
+# 依赖与缓存
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+.git
+.gitignore
+
+# 运行产物不进镜像
+build
+logs
+
+# 密钥绝不打进镜像，由 docker-compose 用 env_file 在运行时注入
+.env
+*.env.local
+
+# 本地产物
+eval/report.json

@@ -1,0 +1,16 @@
+services:
+  rag:
+    build: .
+    image: construction-rag-bot:local
+    container_name: construction-rag-bot
+    ports:
+      - "8000:8000"
+    # 密钥在运行时注入，不进镜像、不进仓库
+    env_file:
+      - .env
+    volumes:
+      # 向量库与切块索引挂在容器外：重建镜像不用重新建库
+      - ./build:/app/build
+      # 调用日志与漏答记录留痕，便于排查
+      - ./logs:/app/logs
+    restart: unless-stopped

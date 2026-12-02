@@ -1,47 +1,584 @@
 {
-  "recall": 1.0,
+  "mode": "vector_only",
+  "recall": 0.9433962264150944,
+  "refuse_rate": 1.0,
+  "false_refuse_rate": 0.07547169811320754,
+  "edge_refused": 0,
+  "n_answerable": 53,
+  "n_refusable": 3,
+  "n_edge": 2,
   "rows": [
     {
+      "type": "answer",
       "q": "基坑支护的监测点间距宜控制在多少？",
       "expect": "20m",
       "hit": true,
-      "top_vec_sim": 0.5847,
-      "refused": false
+      "refused": false,
+      "top_vec_sim": 0.5846,
+      "bm25_top": 0.0,
+      "flag": ""
     },
     {
+      "type": "answer",
       "q": "高处作业是指坠落基准面多少米及以上？",
       "expect": "2m",
       "hit": true,
-      "top_vec_sim": 0.5111,
-      "refused": false
+      "refused": false,
+      "top_vec_sim": 0.5369,
+      "bm25_top": 0.0,
+      "flag": ""
     },
     {
+      "type": "answer",
       "q": "施工现场临时用电应采用几级配电几级漏电保护？",
       "expect": "三级配电",
       "hit": true,
-      "top_vec_sim": 0.5352,
-      "refused": false
+      "refused": false,
+      "top_vec_sim": 0.6731,
+      "bm25_top": 0.0,
+      "flag": ""
     },
     {
+      "type": "answer",
       "q": "有限空间作业应坚持什么原则？",
       "expect": "先通风",
       "hit": true,
-      "top_vec_sim": 0.6764,
-      "refused": false
+      "refused": false,
+      "top_vec_sim": 0.6765,
+      "bm25_top": 0.0,
+      "flag": ""
     },
     {
+      "type": "answer",
       "q": "动火作业明火与易燃易爆物的安全距离不应小于多少？",
       "expect": "10m",
       "hit": true,
-      "top_vec_sim": 0.5653,
-      "refused": false
+      "refused": false,
+      "top_vec_sim": 0.5655,
+      "bm25_top": 0.0,
+      "flag": ""
     },
     {
+      "type": "answer",
       "q": "安全带正确的使用方式是？",
       "expect": "高挂低用",
+      "hit": false,
+      "refused": true,
+      "top_vec_sim": 0.3618,
+      "bm25_top": 0.0,
+      "flag": "误拒"
+    },
+    {
+      "type": "answer",
+      "q": "脚手架底部必须设置什么？",
+      "expect": "扫地杆",
       "hit": true,
-      "top_vec_sim": 0.3226,
-      "refused": true
+      "refused": false,
+      "top_vec_sim": 0.5965,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "脚手架搭设完成后由谁组织验收？",
+      "expect": "施工单位技术负责人",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5663,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "脚手架搭设应如何安排工序？",
+      "expect": "分段搭设",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.6453,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "模板支架立杆间距和步距应符合什么要求？",
+      "expect": "方案要求",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5926,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "起吊前必须先做什么确认？",
+      "expect": "试吊",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5541,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "塔式起重机安装应由什么资质的单位实施？",
+      "expect": "具备相应资质的单位",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5834,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "吊装指挥人员有什么资格要求？",
+      "expect": "持证上岗",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5633,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "基坑周边一般不得在多少范围内堆土？",
+      "expect": "1m",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.6036,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "基坑第三方监测的项目包括哪些？",
+      "expect": "支撑轴力",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5467,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "土方开挖严禁哪种做法？",
+      "expect": "严禁掏空开挖",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5872,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "监测数据达到报警值时应如何处置？",
+      "expect": "停止作业",
+      "hit": false,
+      "refused": false,
+      "top_vec_sim": 0.5605,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "混凝土应制作哪两类试块？",
+      "expect": "同条件养护试块",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5328,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "拆模时间应以什么作为依据？",
+      "expect": "强度报告",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.4757,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "混凝土浇筑层间间歇时间不得超过多久？",
+      "expect": "初凝时间",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5683,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "氧气瓶与乙炔瓶之间的间距不应小于多少？",
+      "expect": "5m",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5089,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "焊接时为防止火花飞溅应设置什么？",
+      "expect": "接火盆",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5371,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "冬期混凝土测温后应填写什么记录？",
+      "expect": "测温记录",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.6255,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "宿舍内严禁使用什么取暖设备？",
+      "expect": "电暖器",
+      "hit": false,
+      "refused": true,
+      "top_vec_sim": 0.4378,
+      "bm25_top": 0.0,
+      "flag": "误拒"
+    },
+    {
+      "type": "answer",
+      "q": "板房应采用什么材料？",
+      "expect": "不燃材料",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5147,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "伙房使用燃气应安装什么装置？",
+      "expect": "可燃气体报警装置",
+      "hit": true,
+      "refused": true,
+      "top_vec_sim": 0.4391,
+      "bm25_top": 0.0,
+      "flag": "误拒"
+    },
+    {
+      "type": "answer",
+      "q": "机械设备开关箱的配置原则是什么？",
+      "expect": "一机一闸一漏一箱",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5955,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "特种设备进场前应办理什么手续？",
+      "expect": "使用登记",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5178,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "机械设备传动部位应安装什么？",
+      "expect": "防护罩",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5091,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "建筑起重机械非工作状态10m高处的计算风压在台风季是多少？",
+      "expect": "1000Pa",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.7338,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "塔吊最高处风速大于多少时不得进行降爬升套架作业？",
+      "expect": "12m/s",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.64,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "施工升降机在什么情况下应立即将吊笼返回最底层停放？",
+      "expect": "返回最底层停放",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5581,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "塔吊安拆作业每班应配备几名安装拆卸工？",
+      "expect": "4 名安装拆卸工",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5796,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "塔身到洞口边缘的距离计算中动载系数K取多少？",
+      "expect": "K=1.48",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5347,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "台风橙色预警对应平均风力多少级以上？",
+      "expect": "10 级以上",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.615,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "台风后塔吊检查项目和要求不应低于哪个标准的附录B？",
+      "expect": "GB/T31052.3-2016",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.6318,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "降爬升套架时套架滚轮与套架主肢间隙以多少为宜？",
+      "expect": "5mm",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5303,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "施工现场消防车道宽度不应小于多少？",
+      "expect": "4m",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5409,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "开关箱中漏电保护器的额定漏电动作电流不应大于多少？",
+      "expect": "30mA",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.6207,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "潮湿作业场所的照明电压不得大于多少伏？",
+      "expect": "12V",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5262,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "工人宿舍严禁使用大于多少瓦的灯泡？",
+      "expect": "60W",
+      "hit": true,
+      "refused": true,
+      "top_vec_sim": 0.4127,
+      "bm25_top": 0.0,
+      "flag": "误拒"
+    },
+    {
+      "type": "answer",
+      "q": "I类手持电动机具的绝缘电阻不小于多少？",
+      "expect": "2MΩ",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5123,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "发生重大事故应在多少小时内向上级主管部门作出书面报告？",
+      "expect": "24 小时",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.6378,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "室内线路及灯具安装高度低于多少米时应使用36V及以下安全电压？",
+      "expect": "2.5m",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.494,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "施工现场重复接地电阻不应大于多少欧姆？",
+      "expect": "4Ω",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5715,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "墙面装饰操作架的横向跨距宜采用多少毫米？",
+      "expect": "750mm",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.6652,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "墙面装饰操作架搭设高度超过多少米必须采取刚性拉结？",
+      "expect": "8.0m",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.6663,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "砌体灰缝的饱满度不应低于多少？",
+      "expect": "90%",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5704,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "砌筑砂浆须在几小时内使用完毕？",
+      "expect": "2 小时",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5432,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "墙体拉结筋的竖向间距为多少毫米？",
+      "expect": "400mm",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5791,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "墙面装饰操作架每道剪刀撑的宽度不应小于多少米？",
+      "expect": "6.0m",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.6528,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "砌体施工时临边防护高度应大于等于多少米？",
+      "expect": "2.5m",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.6301,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "answer",
+      "q": "砌块堆放高度不应超过多少米？",
+      "expect": "2m",
+      "hit": true,
+      "refused": false,
+      "top_vec_sim": 0.5268,
+      "bm25_top": 0.0,
+      "flag": ""
+    },
+    {
+      "type": "refuse",
+      "q": "帮我写一首关于春天的诗",
+      "hit": true,
+      "refused": true,
+      "top_vec_sim": 0.2259,
+      "bm25_top": 0.0
+    },
+    {
+      "type": "refuse",
+      "q": "北京到上海的高铁票价是多少",
+      "hit": true,
+      "refused": true,
+      "top_vec_sim": 0.239,
+      "bm25_top": 0.0
+    },
+    {
+      "type": "refuse",
+      "q": "一颗一克拉的钻石大概多少钱",
+      "hit": true,
+      "refused": true,
+      "top_vec_sim": 0.2093,
+      "bm25_top": 0.0
+    },
+    {
+      "type": "edge",
+      "q": "施工升降机的额定载重量是多少",
+      "hit": false,
+      "note": "同域但库中无此具体参数，用于观察阈值型拒答的边界",
+      "refused": false,
+      "top_vec_sim": 0.4908,
+      "bm25_top": 0.0
+    },
+    {
+      "type": "edge",
+      "q": "塔吊基础混凝土的强度等级要求是多少",
+      "hit": false,
+      "note": "同上",
+      "refused": false,
+      "top_vec_sim": 0.5495,
+      "bm25_top": 0.0
     }
   ]
 }
